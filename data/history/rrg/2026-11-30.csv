@@ -1,0 +1,295 @@
+symbol,kind,sector,d_ratio,d_momentum,d_quadrant,d_quadrant_vs_sector,w_ratio,w_momentum,w_quadrant,w_quadrant_vs_sector
+Commercial Banks,sector,Commercial Banks,101.79,100.41,Leading,,101.64,99.32,Weakening,
+Development Banks,sector,Development Banks,101.75,102.07,Leading,,98.99,101.13,Improving,
+Finance,sector,Finance,98.49,101.03,Improving,,98.42,101.3,Improving,
+Hotels & Tourism,sector,Hotels & Tourism,98.95,97.73,Lagging,,98.56,101.62,Improving,
+Hydropower,sector,Hydropower,99.81,99.41,Lagging,,98.92,101.29,Improving,
+Investment,sector,Investment,100.44,102.14,Leading,,98.42,100.39,Improving,
+Life Insurance,sector,Life Insurance,98.44,101.33,Improving,,97.67,98.68,Lagging,
+Manufacturing & Processing,sector,Manufacturing & Processing,98.18,98.02,Lagging,,98.16,98.49,Lagging,
+Microfinance,sector,Microfinance,98.12,98.93,Lagging,,97.79,99.25,Lagging,
+Mutual Fund,sector,Mutual Fund,100.87,98.69,Weakening,,99.12,101.31,Improving,
+Non-Life Insurance,sector,Non-Life Insurance,98.36,98.84,Lagging,,98.61,100.98,Improving,
+Others,sector,Others,99.8,98.6,Lagging,,99.04,101.71,Improving,
+Trading,sector,Trading,98.17,98.95,Lagging,,98.24,99.94,Lagging,
+ACLBSL,stock,Microfinance,98.37,100.85,Improving,Improving,97.91,100.55,Improving,Improving
+ADBL,stock,Commercial Banks,102.06,101.24,Leading,Lagging,101.73,99.16,Weakening,Leading
+AHL,stock,Hydropower,101.04,98.72,Weakening,Weakening,99.29,102.18,Improving,Improving
+AHPC,stock,Hydropower,98.93,101.44,Improving,Improving,100.54,98.68,Weakening,Weakening
+AKJCL,stock,Hydropower,98.28,99.25,Lagging,Lagging,97.89,100.06,Improving,Lagging
+AKPL,stock,Hydropower,99.03,101.4,Improving,Improving,98.57,98.5,Lagging,Weakening
+ALBSL,stock,Microfinance,98.28,102.2,Improving,Improving,99.92,98.9,Lagging,Weakening
+ALICL,stock,Life Insurance,99.44,100.87,Improving,Leading,100.02,98.99,Weakening,Weakening
+ANLB,stock,Microfinance,97.88,98.79,Lagging,Lagging,98.56,100.99,Improving,Improving
+APHL,stock,Hydropower,100.16,98.99,Weakening,Weakening,,,,
+API,stock,Hydropower,99.74,100.93,Improving,Improving,99.58,98.27,Lagging,Weakening
+AVYAN,stock,Microfinance,98.37,101.62,Improving,Improving,97.71,98.75,Lagging,Lagging
+BANDIPUR,stock,Hotels & Tourism,98.46,101.48,Improving,Improving,98.27,99.85,Lagging,Lagging
+BARUN,stock,Hydropower,101.55,99.59,Weakening,Weakening,101.86,99.15,Weakening,Weakening
+BBC,stock,Trading,98.28,99.42,Lagging,Improving,98.25,100.06,Improving,Improving
+BEDC,stock,Hydropower,101.46,100.11,Leading,Leading,98.99,101.92,Improving,Improving
+BFC,stock,Finance,101.65,98.23,Weakening,Weakening,100.27,102.15,Leading,Leading
+BGWT,stock,Hydropower,103.07,102.58,Leading,Leading,99.53,101.71,Improving,Improving
+BHCL,stock,Hydropower,101.17,99.46,Weakening,Weakening,101.5,98.43,Weakening,Weakening
+BHDC,stock,Hydropower,101.26,98.19,Weakening,Weakening,102.06,101.02,Leading,Weakening
+BHL,stock,Hydropower,98.66,101.64,Improving,Improving,101.23,98.68,Weakening,Weakening
+BHPL,stock,Hydropower,99.99,98.04,Lagging,Weakening,98.66,102.04,Improving,Improving
+BJHL,stock,Hydropower,97.69,100.03,Improving,Lagging,98.41,100.85,Improving,Improving
+BNHC,stock,Hydropower,98.71,101.11,Improving,Improving,98.07,97.8,Lagging,Lagging
+BNL,stock,Manufacturing & Processing,,,,Weakening,,,,Improving
+BNT,stock,Manufacturing & Processing,101.11,99.2,Weakening,Weakening,101.7,99.88,Weakening,Leading
+BPCL,stock,Hydropower,97.66,98.55,Lagging,Lagging,101.32,98.94,Weakening,Weakening
+BUNGAL,stock,Hydropower,101.63,101.4,Leading,Leading,98.74,101.2,Improving,Improving
+CBBL,stock,Microfinance,101.34,99.59,Weakening,Weakening,101.59,100.41,Leading,Leading
+CFCL,stock,Finance,97.97,98.5,Lagging,Lagging,98.41,101.21,Improving,Leading
+CGH,stock,Hotels & Tourism,98.33,98.34,Lagging,Lagging,98.02,99.26,Lagging,Lagging
+CHCL,stock,Hydropower,98.77,101.18,Improving,Improving,98.79,101.13,Improving,Improving
+CHDC,stock,Investment,98.55,100.2,Improving,Improving,99.55,98.45,Lagging,Weakening
+CHL,stock,Hydropower,98.55,100.77,Improving,Improving,98.03,99.38,Lagging,Lagging
+CIT,stock,Investment,102.18,102.39,Leading,Weakening,100.02,98.9,Weakening,Weakening
+CITY,stock,Hotels & Tourism,99.19,101.08,Improving,Improving,98.36,99.87,Lagging,Lagging
+CKHL,stock,Hydropower,98.69,100.45,Improving,Improving,98.05,100.1,Improving,Lagging
+CLI,stock,Life Insurance,98.56,101.4,Improving,Weakening,98.52,99.63,Lagging,Weakening
+CORBL,stock,Development Banks,98.06,99.72,Lagging,Lagging,98.67,99.87,Lagging,Lagging
+CREST,stock,Life Insurance,97.96,98.79,Lagging,Lagging,98.02,100.6,Improving,Improving
+CYCL,stock,Microfinance,98.47,101.24,Improving,Improving,97.66,98.35,Lagging,Lagging
+CZBIL,stock,Commercial Banks,101.82,100.82,Leading,Lagging,101.56,98.26,Weakening,Weakening
+DDBL,stock,Microfinance,100.84,99.67,Weakening,Weakening,101.32,99.65,Weakening,Leading
+DHEL,stock,Hydropower,98.85,101.55,Improving,Improving,98.45,101.42,Improving,Improving
+DHPL,stock,Hydropower,98.5,100.73,Improving,Improving,98.49,101.47,Improving,Improving
+DLBS,stock,Microfinance,98.59,100.7,Improving,Improving,97.93,98.88,Lagging,Lagging
+DOLTI,stock,Hydropower,101.68,99.88,Weakening,Leading,100.92,102.43,Leading,Leading
+DORDI,stock,Hydropower,101.97,100.74,Leading,Leading,101.84,99.17,Weakening,Weakening
+EBL,stock,Commercial Banks,101.9,100.9,Leading,Lagging,101.44,100.45,Leading,Lagging
+ECL,stock,Manufacturing & Processing,98.4,100.65,Improving,Improving,,,,
+EDBL,stock,Development Banks,98.43,99.81,Lagging,Lagging,97.77,98.45,Lagging,Lagging
+EHPL,stock,Hydropower,100.74,101.28,Leading,Leading,98.82,99.55,Lagging,Lagging
+ENL,stock,Investment,98.75,99.01,Lagging,Lagging,98.75,101.21,Improving,Improving
+FMDBL,stock,Microfinance,98.13,99.01,Lagging,Lagging,98.02,100.17,Improving,Lagging
+FOWAD,stock,Microfinance,98.15,101.48,Improving,Improving,97.85,97.83,Lagging,Lagging
+GBBL,stock,Development Banks,102.15,101.54,Leading,Leading,101.27,99.5,Weakening,Weakening
+GBIME,stock,Commercial Banks,101.64,100.76,Leading,Weakening,101.99,101.64,Leading,Leading
+GBLBS,stock,Microfinance,98.42,100.9,Improving,Improving,98.23,100.44,Improving,Improving
+GCIL,stock,Manufacturing & Processing,98.76,100.67,Improving,Improving,98.37,97.64,Lagging,Lagging
+GFCL,stock,Finance,98.62,100.65,Improving,Weakening,98.51,101.05,Improving,Leading
+GHL,stock,Hydropower,99.23,97.08,Lagging,Lagging,101.5,98.24,Weakening,Weakening
+GILB,stock,Microfinance,97.87,97.39,Lagging,Weakening,98.56,98.47,Lagging,Weakening
+GLBSL,stock,Microfinance,97.91,98.9,Lagging,Lagging,97.83,100.86,Improving,Improving
+GLH,stock,Hydropower,99.18,101.21,Improving,Improving,99.79,98.37,Lagging,Weakening
+GMFBS,stock,Microfinance,98.39,100.54,Improving,Improving,98.19,100.29,Improving,Improving
+GMFIL,stock,Finance,98.39,101.13,Improving,Improving,98.25,100.86,Improving,Lagging
+GMLI,stock,Life Insurance,98.5,98.59,Lagging,Lagging,98.39,100.03,Improving,Improving
+GRDBL,stock,Development Banks,98.42,99.31,Lagging,Lagging,98.44,101.25,Improving,Improving
+GUFL,stock,Finance,100.11,100.04,Leading,Weakening,98.75,101.47,Improving,Leading
+GVL,stock,Hydropower,97.69,97.28,Lagging,Lagging,101.45,98.55,Weakening,Weakening
+HATHY,stock,Investment,101.4,103.15,Leading,Leading,98.75,101.75,Improving,Improving
+HBL,stock,Commercial Banks,101.68,101.73,Leading,Improving,101.81,99.07,Weakening,Improving
+HDHPC,stock,Hydropower,98.75,100.93,Improving,Improving,99.59,98.4,Lagging,Weakening
+HDL,stock,Manufacturing & Processing,101.65,100.52,Leading,Weakening,101.43,98.76,Weakening,Weakening
+HEI,stock,Non-Life Insurance,98.05,99.8,Lagging,Lagging,98.36,101.19,Improving,Improving
+HFIN,stock,Hotels & Tourism,98.16,99.99,Lagging,Improving,98.36,101.19,Improving,Improving
+HHL,stock,Hydropower,98.78,102.09,Improving,Improving,101.3,99.65,Weakening,Weakening
+HIDCL,stock,Investment,99.44,101.01,Improving,Improving,98.08,98.2,Lagging,Leading
+HIMSTAR,stock,Hydropower,100.99,99.52,Weakening,Weakening,98.71,100.32,Improving,Lagging
+HLBSL,stock,Microfinance,97.99,98.0,Lagging,Leading,98.06,98.42,Lagging,Leading
+HLI,stock,Life Insurance,98.49,101.4,Improving,Leading,98.37,100.4,Improving,Improving
+HPPL,stock,Hydropower,101.55,100.4,Leading,Weakening,101.76,100.09,Leading,Weakening
+HRL,stock,Others,98.08,98.31,Lagging,Lagging,98.6,101.55,Improving,Improving
+HURJA,stock,Hydropower,102.16,101.05,Leading,Leading,101.76,98.72,Weakening,Weakening
+ICFC,stock,Finance,99.29,101.46,Improving,Leading,101.33,100.3,Leading,Weakening
+IGI,stock,Non-Life Insurance,98.08,101.5,Improving,Improving,98.28,100.89,Improving,Weakening
+IHL,stock,Hydropower,98.35,98.43,Lagging,Lagging,98.51,98.62,Lagging,Lagging
+ILBS,stock,Microfinance,98.11,98.47,Lagging,Weakening,100.7,98.66,Weakening,Weakening
+ILI,stock,Life Insurance,98.33,99.86,Lagging,Weakening,100.95,98.39,Weakening,Weakening
+JBBL,stock,Development Banks,101.69,101.19,Leading,Leading,101.5,99.19,Weakening,Weakening
+JBLB,stock,Microfinance,99.78,99.53,Lagging,Leading,100.11,98.88,Weakening,Leading
+JFL,stock,Finance,98.83,101.32,Improving,Leading,98.76,101.15,Improving,Improving
+JHAPA,stock,Others,97.89,98.19,Lagging,Lagging,98.08,98.84,Lagging,Lagging
+JOSHI,stock,Hydropower,99.12,101.56,Improving,Lagging,98.38,100.01,Improving,Lagging
+JSLBB,stock,Microfinance,97.79,98.4,Lagging,Lagging,97.96,99.01,Lagging,Lagging
+KAHL,stock,Hydropower,97.28,97.38,Lagging,Lagging,,,,
+KBL,stock,Commercial Banks,101.08,101.41,Leading,Improving,101.28,98.4,Weakening,Lagging
+KBSH,stock,Hydropower,99.46,99.57,Lagging,Lagging,99.18,98.78,Lagging,Lagging
+KDL,stock,Hotels & Tourism,98.57,101.8,Improving,Improving,98.46,101.1,Improving,Improving
+KHPL,stock,Hydropower,97.71,98.92,Lagging,Lagging,,,,
+KKHC,stock,Hydropower,99.14,101.39,Improving,Improving,98.2,99.12,Lagging,Lagging
+KMCDB,stock,Microfinance,98.53,101.61,Improving,Leading,98.09,98.24,Lagging,Lagging
+KPCL,stock,Hydropower,101.49,100.02,Leading,Leading,102.29,101.83,Leading,Weakening
+KSBBL,stock,Development Banks,101.7,101.35,Leading,Weakening,101.02,101.61,Leading,Leading
+LBBL,stock,Development Banks,102.09,100.68,Leading,Leading,102.16,100.7,Leading,Leading
+LEC,stock,Hydropower,98.98,100.54,Improving,Improving,99.95,98.64,Lagging,Weakening
+LICN,stock,Life Insurance,98.33,100.14,Improving,Weakening,100.73,98.83,Weakening,Weakening
+LLBS,stock,Microfinance,98.05,98.86,Lagging,Lagging,98.41,101.3,Improving,Improving
+LSL,stock,Commercial Banks,101.89,100.06,Leading,Leading,101.6,98.64,Weakening,Weakening
+MABEL,stock,Hydropower,97.63,98.26,Lagging,Lagging,98.3,100.11,Improving,Lagging
+MAKAR,stock,Hydropower,101.11,99.3,Weakening,Weakening,101.77,102.31,Leading,Leading
+MANDU,stock,Hydropower,101.87,101.15,Leading,Leading,101.89,99.96,Weakening,Weakening
+MATRI,stock,Microfinance,98.17,98.61,Lagging,Weakening,98.6,100.77,Improving,Improving
+MBJC,stock,Hydropower,101.88,100.91,Leading,Leading,101.55,98.78,Weakening,Weakening
+MBL,stock,Commercial Banks,101.65,101.6,Leading,Improving,101.58,98.8,Weakening,Weakening
+MCHL,stock,Hydropower,100.86,100.56,Leading,Leading,98.68,100.3,Improving,Lagging
+MDB,stock,Development Banks,101.51,100.4,Leading,Lagging,99.5,101.3,Improving,Leading
+MEHL,stock,Hydropower,101.37,100.56,Leading,Leading,98.87,99.63,Lagging,Lagging
+MEL,stock,Hydropower,100.69,102.71,Leading,Leading,98.57,98.19,Lagging,Lagging
+MEN,stock,Hydropower,102.82,102.53,Leading,Leading,101.61,99.69,Weakening,Weakening
+MEPDL,stock,Hydropower,98.89,98.12,Lagging,Lagging,,,,
+MERO,stock,Microfinance,98.0,98.54,Lagging,Lagging,98.65,100.5,Improving,Improving
+MFIL,stock,Finance,99.42,100.97,Improving,Leading,98.09,99.55,Lagging,Weakening
+MHCL,stock,Hydropower,101.65,98.94,Weakening,Weakening,99.36,101.59,Improving,Improving
+MHL,stock,Hydropower,101.45,99.5,Weakening,Weakening,102.35,102.04,Leading,Leading
+MHNL,stock,Hydropower,101.61,99.42,Weakening,Weakening,102.08,98.71,Weakening,Weakening
+MKCL,stock,Others,98.54,101.95,Improving,Improving,98.39,100.95,Improving,Improving
+MKHC,stock,Hydropower,100.82,98.83,Weakening,Weakening,99.6,101.54,Improving,Improving
+MKHL,stock,Hydropower,98.18,101.11,Improving,Improving,97.22,97.12,Lagging,Lagging
+MKJC,stock,Hydropower,98.61,100.29,Improving,Lagging,98.65,100.36,Improving,Improving
+MLBBL,stock,Microfinance,98.79,99.24,Lagging,Leading,98.65,100.39,Improving,Improving
+MLBL,stock,Development Banks,99.91,102.14,Improving,Improving,101.24,98.59,Weakening,Weakening
+MLBS,stock,Microfinance,98.46,101.12,Improving,Improving,98.44,100.44,Improving,Improving
+MLBSL,stock,Microfinance,98.57,98.34,Lagging,Leading,98.71,100.05,Improving,Improving
+MMKJL,stock,Hydropower,102.47,100.62,Leading,Leading,99.59,101.26,Improving,Improving
+MNBBL,stock,Development Banks,100.76,98.94,Weakening,Lagging,98.97,101.26,Improving,Improving
+MPFL,stock,Finance,98.82,101.21,Improving,Improving,98.3,100.6,Improving,Weakening
+MSHL,stock,Hydropower,99.45,98.1,Lagging,Lagging,98.99,100.94,Improving,Improving
+MSLB,stock,Microfinance,98.15,97.77,Lagging,Weakening,98.35,100.14,Improving,Lagging
+NABBC,stock,Development Banks,98.39,100.91,Improving,Lagging,98.23,100.09,Improving,Lagging
+NABIL,stock,Commercial Banks,101.89,99.31,Weakening,Lagging,101.63,103.17,Leading,Lagging
+NADEP,stock,Microfinance,98.16,100.03,Improving,Improving,98.01,101.13,Improving,Improving
+NBL,stock,Commercial Banks,101.61,99.05,Weakening,Leading,101.52,99.07,Weakening,Weakening
+NESDO,stock,Microfinance,97.96,99.46,Lagging,Lagging,98.2,100.72,Improving,Improving
+NFS,stock,Finance,97.94,99.41,Lagging,Lagging,98.59,101.23,Improving,Improving
+NGPL,stock,Hydropower,100.27,101.28,Leading,Leading,98.6,99.82,Lagging,Lagging
+NHDL,stock,Hydropower,101.43,98.82,Weakening,Weakening,101.68,100.4,Leading,Weakening
+NHPC,stock,Hydropower,99.4,101.81,Improving,Improving,98.13,99.67,Lagging,Lagging
+NICA,stock,Commercial Banks,99.97,99.11,Lagging,Lagging,102.18,101.87,Leading,Improving
+NICL,stock,Non-Life Insurance,98.59,99.76,Lagging,Improving,98.48,101.0,Improving,Improving
+NICLBSL,stock,Microfinance,98.25,98.64,Lagging,Leading,98.5,101.09,Improving,Improving
+NIFRA,stock,Investment,100.31,102.36,Leading,Improving,98.5,98.25,Lagging,Weakening
+NIL,stock,Non-Life Insurance,102.19,101.69,Leading,Weakening,98.91,101.11,Improving,Improving
+NIMB,stock,Commercial Banks,101.48,101.3,Leading,Lagging,101.74,99.38,Weakening,Improving
+NLG,stock,Non-Life Insurance,98.34,99.92,Lagging,Leading,98.71,100.86,Improving,Improving
+NLIC,stock,Life Insurance,98.41,100.9,Improving,Weakening,99.07,100.24,Improving,Leading
+NLICL,stock,Life Insurance,98.41,100.93,Improving,Weakening,99.3,98.29,Lagging,Leading
+NMB,stock,Commercial Banks,101.32,100.27,Leading,Leading,101.61,97.91,Weakening,Weakening
+NMBMF,stock,Microfinance,98.8,97.99,Lagging,Weakening,97.7,99.85,Lagging,Leading
+NMFBS,stock,Microfinance,101.2,99.97,Weakening,Weakening,101.15,98.86,Weakening,Weakening
+NMIC,stock,Non-Life Insurance,98.32,102.13,Improving,Improving,98.16,99.35,Lagging,Lagging
+NMLBBL,stock,Microfinance,98.54,101.01,Improving,Improving,98.08,98.17,Lagging,Lagging
+NRIC,stock,Others,98.86,98.68,Lagging,Lagging,99.08,101.08,Improving,Improving
+NRM,stock,Others,98.44,98.49,Lagging,Lagging,98.9,101.56,Improving,Lagging
+NRN,stock,Investment,100.51,99.14,Weakening,Weakening,98.93,99.06,Lagging,Weakening
+NTC,stock,Others,101.49,98.94,Weakening,Leading,101.78,99.96,Weakening,Weakening
+NUBL,stock,Microfinance,99.1,101.93,Improving,Leading,99.83,100.0,Lagging,Leading
+NWCL,stock,Others,98.55,101.22,Improving,Improving,98.31,100.43,Improving,Improving
+NYADI,stock,Hydropower,98.74,100.86,Improving,Improving,98.41,100.37,Improving,Lagging
+OHL,stock,Hotels & Tourism,98.99,100.87,Improving,Improving,98.84,100.76,Improving,Leading
+OMPL,stock,Manufacturing & Processing,98.22,100.41,Improving,Improving,97.96,98.63,Lagging,Lagging
+PCBL,stock,Commercial Banks,102.15,101.45,Leading,Leading,101.53,98.54,Weakening,Weakening
+PCIL,stock,Manufacturing & Processing,98.26,100.95,Improving,Improving,97.61,99.79,Lagging,Improving
+PFL,stock,Finance,98.18,101.32,Improving,Improving,,,,Lagging
+PHCL,stock,Hydropower,101.72,99.92,Weakening,Weakening,101.8,98.87,Weakening,Weakening
+PMHPL,stock,Hydropower,102.14,101.2,Leading,Leading,99.09,101.41,Improving,Improving
+PMLI,stock,Life Insurance,98.39,102.0,Improving,Improving,97.39,98.21,Lagging,Lagging
+PPCL,stock,Hydropower,101.21,98.69,Weakening,Weakening,102.38,102.57,Leading,Leading
+PPL,stock,Hydropower,99.57,101.63,Improving,Improving,98.2,98.24,Lagging,Lagging
+PRIN,stock,Non-Life Insurance,101.13,98.71,Weakening,Weakening,99.12,101.42,Improving,Leading
+PROFL,stock,Finance,98.31,100.96,Improving,Improving,98.34,100.52,Improving,Lagging
+PRVU,stock,Commercial Banks,100.31,101.31,Leading,Lagging,99.87,100.26,Improving,Lagging
+PURE,stock,Others,97.87,99.28,Lagging,Improving,97.99,97.97,Lagging,Lagging
+RADHI,stock,Hydropower,98.09,99.93,Lagging,Lagging,97.19,97.43,Lagging,Lagging
+RAWA,stock,Hydropower,101.66,99.92,Weakening,Leading,99.23,100.07,Improving,Lagging
+RBCL,stock,Non-Life Insurance,101.47,100.76,Leading,Weakening,100.13,100.93,Leading,Weakening
+RFPL,stock,Hydropower,101.45,100.25,Leading,Leading,102.19,100.85,Leading,Weakening
+RHGCL,stock,Hydropower,99.9,102.08,Improving,Improving,98.3,98.57,Lagging,Lagging
+RHPL,stock,Hydropower,98.5,100.16,Improving,Improving,98.85,100.74,Improving,Improving
+RIDI,stock,Hydropower,99.54,102.16,Improving,Improving,98.3,99.4,Lagging,Lagging
+RLEL,stock,Hydropower,97.99,98.39,Lagging,Lagging,98.41,101.71,Improving,Improving
+RLFL,stock,Finance,98.4,100.98,Improving,Improving,98.25,101.32,Improving,Lagging
+RNLI,stock,Life Insurance,98.88,101.12,Improving,Leading,100.94,99.93,Weakening,Weakening
+RSDC,stock,Microfinance,97.95,98.58,Lagging,Lagging,97.77,100.58,Improving,Improving
+RSML,stock,Manufacturing & Processing,101.62,99.8,Weakening,Weakening,99.02,100.62,Improving,Improving
+RURU,stock,Hydropower,98.1,99.22,Lagging,Lagging,99.53,100.26,Improving,Weakening
+SABBL,stock,Development Banks,98.47,100.43,Improving,Lagging,98.51,102.07,Improving,Improving
+SADBL,stock,Development Banks,98.55,100.68,Improving,Improving,98.44,97.63,Lagging,Lagging
+SAGAR,stock,Manufacturing & Processing,98.1,98.18,Lagging,Lagging,98.03,99.84,Lagging,Improving
+SAHAS,stock,Hydropower,102.0,99.99,Weakening,Weakening,102.01,100.9,Leading,Leading
+SAIL,stock,Manufacturing & Processing,98.43,100.36,Improving,Improving,98.29,99.87,Lagging,Improving
+SALICO,stock,Non-Life Insurance,98.21,99.66,Lagging,Improving,98.22,100.98,Improving,Lagging
+SANIMA,stock,Commercial Banks,101.72,100.94,Leading,Leading,101.82,100.51,Leading,Leading
+SANVI,stock,Hydropower,101.38,101.58,Leading,Leading,98.61,100.87,Improving,Improving
+SAPDBL,stock,Development Banks,100.17,101.79,Leading,Improving,98.73,100.99,Improving,Improving
+SAPIL,stock,Manufacturing & Processing,98.33,101.22,Improving,Improving,,,,
+SARBTM,stock,Manufacturing & Processing,98.78,98.32,Lagging,Weakening,99.76,98.18,Lagging,Leading
+SBI,stock,Commercial Banks,102.52,102.24,Leading,Improving,101.79,100.14,Leading,Improving
+SBL,stock,Commercial Banks,102.24,102.33,Leading,Improving,101.4,98.19,Weakening,Weakening
+SCB,stock,Commercial Banks,99.03,99.8,Lagging,Lagging,100.6,97.75,Weakening,Improving
+SFCL,stock,Finance,,,,Weakening,,,,Lagging
+SGHC,stock,Hydropower,101.29,98.89,Weakening,Weakening,102.33,102.31,Leading,Leading
+SGHL,stock,Hydropower,99.91,98.23,Lagging,Lagging,,,,
+SGIC,stock,Non-Life Insurance,98.81,100.33,Improving,Leading,98.79,101.06,Improving,Improving
+SHEL,stock,Hydropower,101.56,100.34,Leading,Leading,102.3,100.54,Leading,Weakening
+SHINE,stock,Development Banks,102.29,101.67,Leading,Leading,101.34,99.08,Weakening,Weakening
+SHIVM,stock,Manufacturing & Processing,98.75,101.11,Improving,Improving,100.37,98.79,Weakening,Weakening
+SHL,stock,Hotels & Tourism,101.37,99.32,Weakening,Weakening,101.97,100.88,Leading,Weakening
+SHLB,stock,Microfinance,98.04,98.88,Lagging,Lagging,98.47,100.91,Improving,Improving
+SHPC,stock,Hydropower,101.6,99.36,Weakening,Weakening,101.77,99.25,Weakening,Weakening
+SICL,stock,Non-Life Insurance,99.17,98.5,Lagging,Weakening,98.63,101.16,Improving,Lagging
+SIFC,stock,Finance,98.33,100.14,Improving,Weakening,98.54,100.77,Improving,Leading
+SIKLES,stock,Hydropower,101.56,99.61,Weakening,Weakening,101.83,98.92,Weakening,Weakening
+SINDU,stock,Development Banks,98.65,100.51,Improving,Improving,98.76,100.75,Improving,Improving
+SIPD,stock,Hydropower,98.2,100.08,Improving,Lagging,98.4,101.56,Improving,Improving
+SJCL,stock,Hydropower,99.44,100.53,Improving,Improving,98.87,100.57,Improving,Improving
+SJLIC,stock,Life Insurance,99.01,100.84,Improving,Leading,101.37,99.24,Weakening,Leading
+SKBBL,stock,Microfinance,98.26,98.06,Lagging,Weakening,99.11,98.39,Lagging,Leading
+SKHEL,stock,Hydropower,98.19,100.3,Improving,Improving,98.5,101.1,Improving,Improving
+SKHL,stock,Hydropower,98.0,100.68,Improving,Improving,98.27,101.05,Improving,Improving
+SLBBL,stock,Microfinance,101.27,101.67,Leading,Leading,101.05,98.7,Weakening,Weakening
+SLBSL,stock,Microfinance,98.23,101.27,Improving,Improving,98.26,99.3,Lagging,Lagging
+SMATA,stock,Microfinance,97.56,98.37,Lagging,Lagging,97.72,99.55,Lagging,Improving
+SMB,stock,Microfinance,98.68,97.43,Lagging,Leading,98.28,99.53,Lagging,Lagging
+SMFBS,stock,Microfinance,99.41,98.84,Lagging,Weakening,98.93,100.92,Improving,Leading
+SMH,stock,Hydropower,101.46,99.04,Weakening,Weakening,101.97,99.94,Weakening,Weakening
+SMHL,stock,Hydropower,101.04,101.48,Leading,Leading,101.38,99.29,Weakening,Weakening
+SMJC,stock,Hydropower,101.51,102.21,Leading,Leading,99.55,101.15,Improving,Leading
+SMPDA,stock,Microfinance,97.89,99.11,Lagging,Improving,98.19,99.11,Lagging,Lagging
+SNLI,stock,Life Insurance,99.82,101.45,Improving,Leading,100.17,100.29,Leading,Leading
+SNORL,stock,Hydropower,98.06,99.69,Lagging,Lagging,,,,
+SOHL,stock,Hydropower,99.04,100.91,Improving,Improving,98.22,98.41,Lagging,Lagging
+SONA,stock,Manufacturing & Processing,98.51,100.08,Improving,Lagging,101.08,98.7,Weakening,Weakening
+SOPL,stock,Manufacturing & Processing,97.26,97.6,Lagging,Lagging,,,,
+SPC,stock,Hydropower,101.29,98.74,Weakening,Weakening,100.63,102.62,Leading,Leading
+SPDL,stock,Hydropower,101.84,101.83,Leading,Leading,99.31,102.14,Improving,Improving
+SPHL,stock,Hydropower,98.14,98.5,Lagging,Lagging,98.06,101.5,Improving,Improving
+SPIL,stock,Non-Life Insurance,99.04,100.28,Improving,Improving,98.63,100.91,Improving,Improving
+SPL,stock,Hydropower,98.5,101.57,Improving,Improving,98.31,100.86,Improving,Improving
+SRLI,stock,Life Insurance,99.4,101.69,Improving,Leading,100.84,100.51,Leading,Leading
+SSHL,stock,Hydropower,98.82,100.35,Improving,Improving,99.98,98.6,Lagging,Weakening
+STC,stock,Trading,101.29,98.27,Weakening,Weakening,101.61,99.34,Weakening,Weakening
+SWASTIK,stock,Microfinance,98.1,101.08,Improving,Improving,98.12,99.91,Lagging,Improving
+SWBBL,stock,Microfinance,98.18,99.88,Lagging,Lagging,100.39,97.78,Weakening,Weakening
+SWMF,stock,Microfinance,99.38,98.51,Lagging,Weakening,98.6,99.19,Lagging,Leading
+SYPNL,stock,Manufacturing & Processing,97.9,98.76,Lagging,Lagging,97.61,98.05,Lagging,Lagging
+TAMOR,stock,Hydropower,102.03,103.15,Leading,Leading,101.45,99.17,Weakening,Weakening
+TPC,stock,Hydropower,101.52,101.51,Leading,Leading,101.86,98.91,Weakening,Weakening
+TPKHL,stock,Hydropower,98.21,97.49,Lagging,Lagging,,,,
+TRH,stock,Hotels & Tourism,101.75,99.5,Weakening,Leading,102.02,102.13,Leading,Leading
+TSHL,stock,Hydropower,99.39,102.6,Improving,Improving,98.67,98.41,Lagging,Lagging
+TTL,stock,Others,98.19,100.86,Improving,Improving,97.94,99.15,Lagging,Lagging
+TVCL,stock,Hydropower,98.23,99.26,Lagging,Lagging,98.76,100.86,Improving,Improving
+UAIL,stock,Non-Life Insurance,98.5,100.24,Improving,Leading,98.69,101.23,Improving,Improving
+UHEWA,stock,Hydropower,101.89,99.54,Weakening,Leading,99.87,99.17,Lagging,Weakening
+ULBSL,stock,Microfinance,98.38,98.06,Lagging,Weakening,98.58,100.39,Improving,Improving
+ULHC,stock,Hydropower,100.98,98.8,Weakening,Weakening,99.15,99.61,Lagging,Lagging
+UMHL,stock,Hydropower,97.64,100.24,Improving,Improving,98.17,101.22,Improving,Lagging
+UMRH,stock,Hydropower,102.54,102.04,Leading,Leading,98.82,100.52,Improving,Lagging
+UNHPL,stock,Hydropower,101.38,101.81,Leading,Leading,98.95,101.21,Improving,Lagging
+UNL,stock,Manufacturing & Processing,98.2,98.83,Lagging,Weakening,100.36,97.73,Weakening,Leading
+UNLB,stock,Microfinance,98.81,101.7,Improving,Leading,98.2,98.92,Lagging,Lagging
+UPCL,stock,Hydropower,101.63,101.67,Leading,Leading,98.92,102.4,Improving,Improving
+UPPER,stock,Hydropower,98.51,99.31,Lagging,Lagging,98.65,98.32,Lagging,Weakening
+USHEC,stock,Hydropower,101.95,100.39,Leading,Weakening,102.21,101.11,Leading,Weakening
+USHL,stock,Hydropower,99.0,99.81,Lagging,Lagging,98.53,100.07,Improving,Lagging
+USLB,stock,Microfinance,97.95,98.2,Lagging,Lagging,97.78,98.75,Lagging,Lagging
+VLBS,stock,Microfinance,98.79,100.32,Improving,Improving,98.48,100.69,Improving,Improving
+VLUCL,stock,Hydropower,98.29,101.47,Improving,Improving,98.0,98.09,Lagging,Lagging
+WNLB,stock,Microfinance,,,,Improving,,,,Lagging
+YMHL,stock,Hydropower,98.21,98.18,Lagging,Lagging,,,,
