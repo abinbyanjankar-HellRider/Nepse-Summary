@@ -1949,6 +1949,24 @@
     .tab { min-height: 44px; padding: 4px 2px; }
   }
 
+  /* Market summary: numbers right-aligned so columns line up and never run together */
+  .ms-row > :not(:first-child), .ms-row-3 > :not(:first-child),
+  .ms-head > :not(:first-child), .ms-head-3 > :not(:first-child) { text-align: right; }
+  .ms-row, .ms-row-3, .ms-head, .ms-head-3 { column-gap: 10px; }
+  .ms-stat-val { word-break: normal !important; overflow-wrap: anywhere; }
+  /* phones: the inline styles on #ms-body and the table headers beat the old 768px rule, hence !important */
+  @media (max-width: 899px) {
+    #ms-body { grid-template-columns: 1fr !important; }
+    #ms-body > div { border-right: 0 !important; min-width: 0; }
+    #ms-body > div + div { border-top: 1px solid var(--border); }
+    #ms-body .ms-tab { flex: 1 1 0; padding: 10px 6px; font-size: 13px; }
+    .ms-row, .ms-head { grid-template-columns: minmax(0,1.25fr) minmax(0,1.15fr) minmax(0,1fr) minmax(0,.95fr) !important; }
+    .ms-row-3, .ms-head-3 { grid-template-columns: minmax(0,1.25fr) minmax(0,1.3fr) minmax(0,1fr) !important; }
+    .ms-row .ms-sym, .ms-row-3 .ms-sym { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    #ms-summary-grid { grid-template-columns: 1fr 1fr !important; }
+    #ms-summary-grid .ms-stat-card:first-child { grid-column: 1 / -1; }   /* turnover is the long number */
+  }
+
   @media (min-width: 900px) {
     .topbar, .subnav, .tabbar { display: none; }
     .today-tiles { grid-template-columns: repeat(3, 1fr); }

@@ -93,5 +93,19 @@ class Labels(unittest.TestCase):
         self.assertRegex(JS, r'<button type="button" class="del-ann" aria-label="[^"]+"')
 
 
+
+class PhoneMarketSummary(unittest.TestCase):
+    def phone_rules(self):
+        return CSS.split('/* phones: the inline styles on #ms-body', 1)[1].split('\n  }\n', 1)[0]
+
+    def test_tables_stack_on_phones_despite_inline_grid(self):
+        self.assertRegex(self.phone_rules(), r'#ms-body \{ grid-template-columns: 1fr !important; \}')
+
+    def test_headers_share_row_columns(self):
+        self.assertIn('class="ms-head"', HTML)
+        self.assertIn('class="ms-head-3"', HTML)
+        self.assertRegex(self.phone_rules(), r'\.ms-row, \.ms-head \{ grid-template-columns:[^}]*!important')
+
+
 if __name__ == '__main__':
     unittest.main()
