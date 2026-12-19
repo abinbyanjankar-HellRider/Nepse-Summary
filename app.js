@@ -132,7 +132,7 @@ function initPages() {
   }
   // '#/page' (not '#page') so the browser never jumps to the element with that id
   const fromHash = () => location.hash.replace(/^#\/?/, '');
-  window.addEventListener('hashchange', () => showPage(fromHash(), false));
+  window.addEventListener('hashchange', () => { const p = fromHash(); if (showPage(p, false)) focusPage(p); });
   const start = fromHash();
   showPage(document.querySelector(`main.main > [data-page="${start}"]`) ? start : 'chart-sec', false);
 }
@@ -144,7 +144,9 @@ function showPage(page, push = true) {
     el.classList.toggle('page-on', el.dataset.page === page || el.dataset.page === '*'));
   document.querySelectorAll('.nav-btn').forEach(btn => {
     const m = (btn.getAttribute('data-on-click') || '').match(/'([^']+)'/);
-    btn.classList.toggle('active', !!(m && m[1] === page));
+    const on = !!(m && m[1] === page);
+    btn.classList.toggle('active', on);
+    if (on) btn.setAttribute('aria-current', 'page'); else btn.removeAttribute('aria-current');
   });
   updateGroupNav(page);
   if (push && location.hash !== '#/' + page) history.pushState(null, '', '#/' + page);
@@ -160,13 +162,26 @@ function showPage(page, push = true) {
   return true;
 }
 
+// Keyboard and screen-reader users land on the new page's heading, not on the tab they pressed.
+function focusPage(page) {
+  const hosts = [...document.querySelectorAll(`main.main > [data-page="${page}"]`)];
+  const h = hosts.map(el => el.querySelector('h1, h2, h3')).find(Boolean);
+  const target = h || document.getElementById('main');
+  if (!target) return;
+  if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+  target.focus({ preventScroll: true });
+}
+
+function skipToMain() { focusPage(currentPage); }
+
 function navTo(id) {
-  if (showPage(id)) return;
+  if (showPage(id)) { focusPage(id); return; }
   // an element inside a page (e.g. a sub-section): open its page, then scroll to it
   const el = document.getElementById(id);
   const host = el && el.closest('main.main > [data-page]');
   if (!host) return;
   showPage(host.dataset.page);
+  focusPage(host.dataset.page);
   requestAnimationFrame(() => window.scrollTo({ top: el.getBoundingClientRect().top + window.pageYOffset - 12 }));
 }
 
@@ -1801,7 +1816,7 @@ function updateAnnList() {
     return `<div class="ann-label-item">
       <span style="color:${color};">■</span>
       <span style="flex:1;">${label}</span>
-      <span class="del-ann" data-on-click="deleteAnnotation(${i})">×</span>
+      <button type="button" class="del-ann" aria-label="Delete annotation ${i + 1}" data-on-click="deleteAnnotation(${i})">×</button>
     </div>`;
   }).join('');
   document.getElementById('ann-count').textContent = saState.annotations.length;

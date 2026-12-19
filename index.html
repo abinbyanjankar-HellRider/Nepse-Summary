@@ -20,6 +20,7 @@
 <!-- NEPSE-DATA:END -->
 </head>
 <body>
+<a class="skip-link" href="#main" data-on-click="skipToMain(); return false">Skip to content</a>
 
 <!-- HEADER -->
 <aside class="sidebar">
@@ -96,7 +97,7 @@
 </nav>
 
 <!-- MAIN -->
-<main class="main">
+<main class="main" id="main" tabindex="-1">
 
   <!-- TODAY'S CLOSE — the home page opens with what happened today -->
   <section class="close-report" id="close-report" aria-labelledby="cr-heading">
@@ -1328,7 +1329,7 @@
                 <div class="ai-title"><div class="ai-title-dot"></div>AI Analysis Output — <span id="ai-output-symbol" style="color:var(--text2);">No stock loaded</span></div>
                 <div style="display:flex;gap:6px;">
                   <button class="ann-btn" id="copy-ai-btn" data-on-click="copyAIOutput()" style="display:none;">📋 Copy</button>
-                  <button class="ann-btn" id="clear-ai-btn" data-on-click="clearAIOutput()" style="display:none;">✕</button>
+                  <button class="ann-btn" id="clear-ai-btn" data-on-click="clearAIOutput()" style="display:none;" aria-label="Clear analysis" title="Clear analysis">✕</button>
                 </div>
               </div>
               <div class="ai-body" id="ai-output-body">
