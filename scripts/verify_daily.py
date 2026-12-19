@@ -66,6 +66,21 @@ def check(cid, name, status, detail, items=None):
     return {'id': cid, 'name': name, 'status': status, 'detail': detail, 'items': items or []}
 
 
+def soften_after_gap(checks, gap_days, prev_day):
+    """A missed day makes the 'previous session' an older close, so prices moved in
+    between and continuity mismatches are expected. Report them as warnings (the
+    history_gaps check already flags the gap); otherwise one missed update fails every
+    later run, nothing is committed and the gap never closes."""
+    if not gap_days:
+        return checks
+    for c in checks:
+        if c['id'] in ('index_continuity', 'price_continuity') and c['status'] == 'error':
+            c['status'] = 'warn'
+            c['detail'] += (f' — expected after a gap: the previous stored session is {prev_day} and '
+                            f'{len(gap_days)} weekday(s) are missing, so prices moved in between')
+    return checks
+
+
 def main():
     if not LATEST.exists():
         log('verify: no data/latest.json yet — nothing to verify')
@@ -92,6 +107,7 @@ def main():
         checks.append(check('index_continuity', 'Index change vs stored previous close', 'warn',
                              'No earlier close stored — first day of history'))
 
+    gap_days = []
     # 2. Gaps between the previous stored day and today (weekday calendar,
     #    minus the holidays listed in data/reference/holidays.csv)
     if prev_day:
@@ -109,6 +125,7 @@ def main():
                              'data/reference/holidays.csv)')
                             + (f' · holiday: {", ".join(f"{d} {holidays[d]}" for d in closed)}' if closed else ''),
                             weekdays))
+        gap_days = weekdays
 
     # 3. Price continuity: today's "prev close" vs yesterday's stored LTP
     prices = today.get('prices') or []
@@ -137,6 +154,8 @@ def main():
     else:
         checks.append(check('price_continuity', "Today's prev-close = LTP stored for the previous session", 'warn',
                             'No stored price list for the previous session yet (it builds up from the first daily run)'))
+
+    soften_after_gap(checks, gap_days, prev_day)
 
     # 4. Cross-source: ShareSansar LTP vs MeroLagani close, same day
     if prices:

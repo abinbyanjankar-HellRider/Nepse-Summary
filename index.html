@@ -8427,9 +8427,12 @@ function startDailyScheduler() {
 // are rewritten every minute. Checked every 30 s between 10:50 AM and
 // 3:30 PM NPT (and once at page load, so an evening visit still shows the
 // day's last live snapshot until the official close arrives).
+// Switched off for now: set to true to turn live mode back on
+// (and LIVE_ENABLED in scripts/live_intraday.py).
+const LIVE_INTRADAY_ENABLED = false;
 let _liveAsOf = '';
 async function pollIntraday() {
-  if (!IS_HTTP) return false;
+  if (!LIVE_INTRADAY_ENABLED || !IS_HTTP) return false;
   try {
     const r = await fetch('data/live.json?t=' + Date.now(), { cache: 'no-store' });
     if (!r.ok) return false;
@@ -8452,7 +8455,7 @@ async function pollIntraday() {
   } catch (e) { return false; }
 }
 function startIntradayPoller() {
-  if (!IS_HTTP) return;
+  if (!LIVE_INTRADAY_ENABLED || !IS_HTTP) return;
   setInterval(() => {
     const m = getNPTStatus().mins;
     if (m >= 10 * 60 + 50 && m <= 15 * 60 + 30) pollIntraday();
