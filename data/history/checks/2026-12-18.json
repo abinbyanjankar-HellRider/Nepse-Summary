@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-19T08:40:35+00:00",
+ "status": "warn",
+ "checks": [
+  {
+   "id": "index_continuity",
+   "name": "Index change vs stored previous close",
+   "status": "ok",
+   "detail": "2026-12-17 close 2,571.24 → 2026-12-18 2,571.38: change +0.14",
+   "items": []
+  },
+  {
+   "id": "history_gaps",
+   "name": "No missing trading day since the previous session",
+   "status": "ok",
+   "detail": "Consecutive sessions",
+   "items": []
+  },
+  {
+   "id": "price_continuity",
+   "name": "Today's prev-close = LTP stored for the previous session",
+   "status": "warn",
+   "detail": "No stored price list for the previous session yet (it builds up from the first daily run)",
+   "items": []
+  },
+  {
+   "id": "cross_source",
+   "name": "ShareSansar LTP = MeroLagani close (same day)",
+   "status": "ok",
+   "detail": "279/279 agree within 0.5%",
+   "items": []
+  },
+  {
+   "id": "sector_indices",
+   "name": "All sector indices have today's close",
+   "status": "ok",
+   "detail": "13/13 updated",
+   "items": []
+  },
+  {
+   "id": "breadth",
+   "name": "Gainers + losers + unchanged = scrips traded",
+   "status": "ok",
+   "detail": "160 + 169 + 29 = 358 (scrips traded 358)",
+   "items": []
+  }
+ ],
+ "changes": {
+  "previous_session": "2026-12-17",
+  "index": {
+   "prev": 2571.24,
+   "now": 2571.38,
+   "change": 0.14,
+   "changePct": 0.01
+  },
+  "sectors": [
+   {
+    "sector": "Investment",
+    "close": 92.06,
+    "changePct": 0.4
+   },
+   {
+    "sector": "Commercial Banks",
+    "close": 1609.12,
+    "changePct": 0.19
+   },
+   {
+    "sector": "Hydropower",
+    "close": 3509.85,
+    "changePct": 0.1
+   },
+   {
+    "sector": "Manufacturing & Processing",
+    "close": 9854.3,
+    "changePct": 0.08
+   },
+   {
+    "sector": "Non-Life Insurance",
+    "close": 9110.88,
+    "changePct": -0.01
+   },
+   {
+    "sector": "Development Banks",
+    "close": 5308.21,
+    "changePct": -0.1
+   },
+   {
+    "sector": "Mutual Fund",
+    "close": 19.83,
+    "changePct": -0.2
+   },
+   {
+    "sector": "Hotels & Tourism",
+    "close": 6825.09,
+    "changePct": -0.21
+   },
+   {
+    "sector": "Life Insurance",
+    "close": 11331.1,
+    "changePct": -0.21
+   },
+   {
+    "sector": "Microfinance",
+    "close": 4178.36,
+    "changePct": -0.31
+   },
+   {
+    "sector": "Others",
+    "close": 1737.65,
+    "changePct": -0.32
+   },
+   {
+    "sector": "Finance",
+    "close": 2074.85,
+    "changePct": -0.38
+   },
+   {
+    "sector": "Trading",
+    "close": 2934.04,
+    "changePct": -0.5
+   }
+  ],
+  "turnover": {
+   "prev": 2697717337.0,
+   "now": 2854404548.37
+  },
+  "breadth": {
+   "prev": [
+    null,
+    null
+   ],
+   "now": [
+    160,
+    169
+   ]
+  },
+  "rrg_note": "First archived RRG snapshot — quadrant changes appear from the next session."
+ }
+}

@@ -36,6 +36,8 @@ import market_views as MV
 import secure_server
 
 LIVE_URL   = 'https://www.sharesansar.com/live-trading'
+LIVE_ENABLED = False   # live intraday switched off for now; set True to turn it back on
+                       # (and LIVE_INTRADAY_ENABLED in index.html)
 LIVE_JSON  = ROOT / 'data' / 'live.json'
 LIVE_VIEWS = ROOT / 'data' / 'live_views.json'
 
@@ -219,6 +221,9 @@ def main():
     html = Path(a.html).read_text(encoding='utf-8') if a.html else None
 
     if a.once:
+        if not LIVE_ENABLED:
+            log('live intraday is disabled (LIVE_ENABLED = False) — nothing polled')
+            return 0
         state, _ = poll(symmap, companies, html)
         log(f'poll: {state}')
         return 0 if state in ('live', 'no-session') else 1
@@ -234,7 +239,9 @@ def main():
             time.sleep(20)
 
     seen_session = False
-    while npt_now() < hard_stop:
+    if not LIVE_ENABLED:
+        log('live intraday is disabled (LIVE_ENABLED = False) — no polling')
+    while LIVE_ENABLED and npt_now() < hard_stop:
         state, live = poll(symmap, companies, html)
         if state == 'live':
             seen_session = True

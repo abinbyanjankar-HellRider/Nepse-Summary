@@ -186,10 +186,10 @@ function navTo(id) {
 }
 
 // ---- WYCKOFF LEVELS — the one place to update the analysis levels ----
-// From daily closes (data/history/index.csv); reviewed Sep 24, 2026 with the
+// From daily closes (data/history/index.csv); reviewed Sep 29, 2026 with the
 // nepse-wyckoff-review skill. Cards, ruler, chart lines and trigger status read these.
 const WYCKOFF_LEVELS = {
-  asOf: '2026-09-24',
+  asOf: '2026-09-29',
   ath:       { v: 3198.60, date: '2021-08-18' },
   doubleTop: { v: 3002.07, date: '2025-07-29' },
   rangeTop:  { v: 2960.40, date: '2026-03-24' },
@@ -5012,9 +5012,12 @@ function startDailyScheduler() {
 // are rewritten every minute. Checked every 30 s between 10:50 AM and
 // 3:30 PM NPT (and once at page load, so an evening visit still shows the
 // day's last live snapshot until the official close arrives).
+// Switched off for now: set to true to turn live mode back on
+// (and LIVE_ENABLED in scripts/live_intraday.py).
+const LIVE_INTRADAY_ENABLED = false;
 let _liveAsOf = '';
 async function pollIntraday() {
-  if (!IS_HTTP) return false;
+  if (!LIVE_INTRADAY_ENABLED || !IS_HTTP) return false;
   try {
     const r = await fetch('data/live.json?t=' + Date.now(), { cache: 'no-store' });
     if (!r.ok) return false;
@@ -5037,7 +5040,7 @@ async function pollIntraday() {
   } catch (e) { return false; }
 }
 function startIntradayPoller() {
-  if (!IS_HTTP) return;
+  if (!LIVE_INTRADAY_ENABLED || !IS_HTTP) return;
   setInterval(() => {
     const m = getNPTStatus().mins;
     if (m >= 10 * 60 + 50 && m <= 15 * 60 + 30) pollIntraday();
